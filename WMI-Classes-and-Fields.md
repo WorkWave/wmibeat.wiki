@@ -7,6 +7,17 @@ The following table lists measures that are applicable for any general server.
 
 PerfMeter | Class | Path | Notes
 :--- | :--- | :--- | :---
+System\Processes|||
+System\Threads|||
+Memory\% Committed Bytes In Use|||
+Processor(_Total)\% Processor Time|||
+Processor(_Total)\% Interrupt Time|||
+Paging File(_Total)\% Usage|||
+PhysicalDisk(_Total)\% Disk Read Time|||
+PhysicalDisk(_Total)\% Disk Write Time|||
+PhysicalDisk(_Total)\% Disk Time|||
+LogicalDisk(_Total)\% Free Space|||
+
 
 # IIS Measures
 This table shows metrics that are generally useful for IIS.
@@ -40,3 +51,7 @@ SQLServer:SQL Statistics\Batch Requests/sec|||
 SQLServer:Plan Cache(_Total)\Cache Hit Ratio|||
 SQLServer:Memory Manager\Memory Grants Pending|||
 SQLServer:Buffer Manager\Page life expectancy|||
+SQLServer:General Statistics\Processes blocked|||
+Process(sqlservr)\% Processor Time|||
+SQLServer:Memory Manager\Target Server Memory (KB)|||
+SQLServer:General Statistics\Transactions|||
