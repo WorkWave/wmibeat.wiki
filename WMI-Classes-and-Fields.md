@@ -31,11 +31,14 @@ Web Service(_Total)\Current Connections | | |
 # ASP Measures
 PerfMeter | Class | Path | Notes
 :--- | :--- | :--- | :---
-Active Server Pages\Errors/Sec |||
-Active Server Pages\Requests Executing |||
-Active Server Pages\Requests Queued |||
-Active Server Pages\Requests/Sec |||
-Active Server Pages\Sessions Current |||
+||Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|ErrorsDuringScriptRuntime|
+||Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|ErrorsFromASPPreprocessor|
+||Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|ErrorsFromScriptCompilers|
+Active Server Pages\Errors/Sec |Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|ErrorsPerSec|
+Active Server Pages\Requests Executing |Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|RequestsExecuting|
+Active Server Pages\Requests Queued |Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|RequestsQueued|
+Active Server Pages\Requests/Sec |Win32_PerfFormattedData_ASP_ActiveServerPages||
+Active Server Pages\Sessions Current |Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfRawData_ASP_ActiveServerPages|SessionsCurrent|
 
 # MSSQL Measures
 
