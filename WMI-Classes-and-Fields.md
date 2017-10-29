@@ -44,17 +44,19 @@ Active Server Pages\Sessions Current |Win32_PerfFormattedData_ASP_ActiveServerPa
 
 PerfMeter | Class | Path | Notes
 :--- | :--- | :--- | :---
-SQLServer:General Statistics\Active Temp Tables|||
+SQLServer:Buffer Manager\Page life expectancy|||
 SQLServer:Databases(_Total)\Active Transactions|||
-SQLServer:SQL Errors(_Total)\Errors/sec|||
+
+SQLServer:General Statistics\Active Temp Tables|||
 SQLServer:General Statistics\Logical Connections|||
 SQLServer:General Statistics\Mars Deadlocks|||
+SQLServer:General Statistics\Processes blocked|||
+SQLServer:General Statistics\Transactions|||
+
+SQLServer:SQL Errors(_Total)\Errors/sec|||
 SQLServer:Wait Statistics(Average wait time(ms))\LockWaits|||
 SQLServer:SQL Statistics\Batch Requests/sec|||
 SQLServer:Plan Cache(_Total)\Cache Hit Ratio|||
 SQLServer:Memory Manager\Memory Grants Pending|||
-SQLServer:Buffer Manager\Page life expectancy|||
-SQLServer:General Statistics\Processes blocked|||
 Process(sqlservr)\% Processor Time|||
 SQLServer:Memory Manager\Target Server Memory (KB)|||
-SQLServer:General Statistics\Transactions|||
