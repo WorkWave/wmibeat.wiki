@@ -28,6 +28,13 @@ Web Service(_Total)\Bytes Received/sec | | |
 Web Service(_Total)\Bytes Sent/sec | | |
 Web Service(_Total)\Current Connections | | |
 
+## Test Table
+<table>
+<tr><th colspan="2" align="left">Class/Path</th><th>PerfMeter</th><th>Notes</th></tr>
+<tr><td colspan="2">Win32_PerfFormattedData_ASP_ActiveServerPages<br/>Win32_PerfFormattedData_ASP_ActiveServerPages</td></tr>
+<tr><td style="margin-left:15px">ErrorsDuringScriptRuntime</td><td></td><td></td></tr>
+</table>
+
 # ASP Measures
 PerfMeter | Class | Path | Notes
 :--- | :--- | :--- | :---
